@@ -1,0 +1,741 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sanju Nagarkoti | Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#0f0f14] text-white min-h-screen">
+
+    <!-- Success Messages -->
+    {% if messages %}
+        {% for message in messages %}
+            <div class="bg-green-600 text-white text-center p-4">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endif %}
+
+
+    <!-- Navigation Bar -->
+    <nav class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 py-6 border-b border-gray-800 gap-5">
+
+        <!-- Logo -->
+        <a href="#home" class="text-2xl font-bold whitespace-nowrap">
+            <span class="text-purple-500">S</span>anju
+        </a>
+
+        <!-- Navigation Links -->
+        <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-gray-300">
+
+            <a href="#home" class="hover:text-purple-400 transition">Home</a>
+            <a href="#about" class="hover:text-purple-400 transition">About</a>
+            <a href="#skills" class="hover:text-purple-400 transition">Skills</a>
+            <a href="#projects" class="hover:text-purple-400 transition">Projects</a>
+            <a href="#education" class="hover:text-purple-400 transition">Education</a>
+            <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="min-h-[85vh] flex flex-col md:flex-row items-center justify-between px-6 md:px-16 py-16 gap-12">
+
+        <!-- Left Content -->
+        <div class="flex-1 text-center md:text-left">
+
+            <p class="text-purple-400 text-lg mb-4">
+                Hello, I'm
+            </p>
+
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                Sanju Nagarkoti
+            </h1>
+
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-300 mb-6">
+                Python & Django Developer
+            </h2>
+
+            <p class="text-gray-400 text-lg leading-relaxed max-w-xl mb-8">
+                I'm a passionate developer interested in building
+                responsive web applications and exploring the world
+                of technology and cybersecurity.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-wrap justify-center md:justify-start gap-4">
+
+             <a href="{% static 'cv.pdf' %}"
+   download="Sanju_Nagarkoti_CV.pdf"
+   class="inline-block bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-xl font-semibold transition duration-300">
+    <i class="fas fa-download mr-2"></i>
+    Download CV
+</a>
+
+                <a href="#projects"
+                    class="border border-purple-500 hover:bg-purple-600 px-6 py-3 rounded-lg transition">
+                    View Projects
+                </a>
+
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex justify-center md:justify-start gap-6 mt-8">
+
+                <a href="https://github.com/Sanju-nagarkoti"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 hover:text-purple-400 transition">
+                    GitHub
+                </a>
+
+                <a href="https://linkedin.com/in/sanju-nagarkoti"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 hover:text-purple-400 transition">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Profile Image Placeholder -->
+        <div class="flex-1 flex justify-center">
+
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full
+                        bg-gradient-to-br from-purple-500 to-indigo-900
+                        p-1 shadow-2xl shadow-purple-900/40">
+
+                <div class="w-full h-full rounded-full bg-[#181820]
+                            flex items-center justify-center">
+
+                    <span class="text-7xl font-bold text-purple-400">
+                        SN
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 md:px-16 bg-[#15151d]">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-purple-400 mb-3">
+                    Get to know me
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    About <span class="text-purple-500">Me</span>
+                </h2>
+
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                <!-- About Content -->
+                <div>
+
+                    <h3 class="text-2xl font-semibold mb-5">
+                        Who am I?
+                    </h3>
+
+                    <p class="text-gray-400 leading-8 mb-5">
+                        I am a Bachelor of Computer Applications (BCA)
+                        student passionate about technology and software
+                        development.
+                    </p>
+
+                    <p class="text-gray-400 leading-8 mb-5">
+                        I enjoy learning Python, Django, web development
+                        and exploring cybersecurity. My goal is to build
+                        useful applications and continuously improve
+                        my technical skills.
+                    </p>
+
+                    <p class="text-gray-400 leading-8">
+                        I believe in learning through practice,
+                        solving problems and creating real-world projects.
+                    </p>
+
+                </div>
+
+                <!-- About Cards -->
+                <div class="grid grid-cols-2 gap-5">
+
+                    <div class="bg-[#20202b] p-6 rounded-xl border border-gray-800">
+                        <h3 class="text-3xl font-bold text-purple-400">BCA</h3>
+                        <p class="text-gray-400 mt-3">Education</p>
+                    </div>
+
+                    <div class="bg-[#20202b] p-6 rounded-xl border border-gray-800">
+                        <h3 class="text-3xl font-bold text-purple-400">Python</h3>
+                        <p class="text-gray-400 mt-3">Programming</p>
+                    </div>
+
+                    <div class="bg-[#20202b] p-6 rounded-xl border border-gray-800">
+                        <h3 class="text-3xl font-bold text-purple-400">Django</h3>
+                        <p class="text-gray-400 mt-3">Backend Development</p>
+                    </div>
+
+                    <div class="bg-[#20202b] p-6 rounded-xl border border-gray-800">
+                        <h3 class="text-3xl font-bold text-purple-400">Cyber</h3>
+                        <p class="text-gray-400 mt-3">Area of Interest</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 md:px-16">
+
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Heading -->
+            <div class="text-center mb-14">
+
+                <p class="text-purple-400 mb-3">
+                    What I know
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    My <span class="text-purple-500">Skills</span>
+                </h2>
+
+                <p class="text-gray-400 mt-4">
+                    Technologies and tools I am learning and working with.
+                </p>
+
+            </div>
+
+            <!-- Dynamic Skills Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                {% for skill in skills %}
+
+                    <div class="bg-[#20202b] p-6 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+
+                        <h3 class="text-xl font-semibold mb-4">
+                            {{ skill.name }}
+                        </h3>
+
+                        <div class="w-full bg-gray-700 rounded-full h-2">
+
+                            <div class="bg-purple-500 h-2 rounded-full"
+                                style="width: {{ skill.proficiency }}%;">
+                            </div>
+
+                        </div>
+
+                        <p class="text-gray-400 text-sm mt-3">
+                            {{ skill.description }}
+                        </p>
+
+                        <p class="text-purple-400 text-xs mt-2">
+                            {{ skill.proficiency }}%
+                        </p>
+
+                    </div>
+
+                {% empty %}
+
+                    <p class="text-gray-400 text-center col-span-full">
+                        No skills added yet.
+                    </p>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- Projects Section -->
+<section id="projects" class="py-24 px-6 md:px-16 bg-[#15151d]">
+
+    <div class="max-w-6xl mx-auto">
+
+        <!-- Heading -->
+        <div class="text-center mb-16">
+
+            <p class="text-purple-400 font-semibold tracking-widest uppercase text-sm">
+                My Portfolio
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-bold mt-3">
+                Featured <span class="text-purple-500">Projects</span>
+            </h2>
+
+            <p class="text-gray-400 mt-5 max-w-xl mx-auto">
+                Explore some of my projects, technologies and practical learning experiences.
+            </p>
+
+        </div>
+
+
+        <!-- Projects Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            {% for project in projects %}
+
+                <div class="group bg-[#20202b] rounded-2xl overflow-hidden
+                            border border-gray-800
+                            hover:border-purple-500
+                            hover:-translate-y-2
+                            hover:shadow-xl hover:shadow-purple-900/20
+                            transition duration-300">
+
+                    <!-- Project Image -->
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-purple-600 to-indigo-900">
+
+                        {% if project.image %}
+
+                            <img src="{{ project.image.url }}"
+                                 alt="{{ project.title }}"
+                                 class="w-full h-full object-cover
+                                        group-hover:scale-110 transition duration-500">
+
+                        {% else %}
+
+                            <div class="w-full h-full flex items-center justify-center">
+
+                                <span class="text-3xl font-bold text-white">
+                                    {{ project.title }}
+                                </span>
+
+                            </div>
+
+                        {% endif %}
+
+                    </div>
+
+
+                    <!-- Project Information -->
+                    <div class="p-7">
+
+                        <h3 class="text-2xl font-bold mb-4
+                                   group-hover:text-purple-400 transition">
+
+                            {{ project.title }}
+
+                        </h3>
+
+
+                        <p class="text-gray-400 leading-7 text-sm mb-6">
+
+                            {{ project.description }}
+
+                        </p>
+
+
+                        <!-- Technologies -->
+                       <div class="mb-7">
+    <p class="text-gray-300 font-semibold text-sm mb-3">
+        Technologies Used
+    </p>
+
+    <span class="bg-purple-900/30 text-purple-300
+                 border border-purple-800/40
+                 px-3 py-1 rounded-full text-xs">
+        {{ project.technologies }}
+    </span>
+</div>
+
+                        <!-- Buttons -->
+                        <div class="flex flex-wrap gap-3">
+
+                            {% if project.github_url %}
+
+                                <a href="{{ project.github_url }}"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="bg-purple-600 hover:bg-purple-700
+                                          text-white px-5 py-2 rounded-lg
+                                          text-sm transition">
+
+                                    GitHub ↗
+
+                                </a>
+
+                            {% endif %}
+
+
+                            {% if project.live_demo_url %}
+
+                                <a href="{{ project.live_demo_url }}"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="border border-purple-500
+                                          text-purple-400
+                                          hover:bg-purple-600 hover:text-white
+                                          px-5 py-2 rounded-lg
+                                          text-sm transition">
+
+                                    Live Demo ↗
+
+                                </a>
+
+                            {% endif %}
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            {% empty %}
+
+                <p class="text-gray-400 text-center col-span-full">
+                    No projects available yet.
+                </p>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 px-6 md:px-16 bg-[#0f0f14]">
+
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Heading -->
+            <div class="text-center mb-16">
+
+                <p class="text-purple-400 font-semibold tracking-widest uppercase text-sm">
+                    My Academic Background
+                </p>
+
+                <h2 class="text-4xl font-bold mt-3">
+                    Education <span class="text-purple-500">Journey</span>
+                </h2>
+
+                <p class="text-gray-400 mt-4">
+                    My educational journey and learning experiences.
+                </p>
+
+            </div>
+
+            <!-- Timeline -->
+            <div class="max-w-3xl mx-auto border-l-2 border-purple-500 pl-8 space-y-10">
+
+                <!-- High School -->
+                <div class="relative bg-[#191923] border border-gray-800 rounded-2xl p-6 hover:border-purple-500 transition duration-300">
+
+                    <div class="absolute -left-[42px] top-7 w-5 h-5 bg-purple-500 rounded-full border-4 border-[#0f0f14]"></div>
+
+                    <span class="text-purple-400 text-sm font-semibold">
+                        High School Education
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        +2 (Management)
+                    </h3>
+
+                    <p class="text-gray-400 mt-2">
+                        Bagiswori College
+                    </p>
+
+                    <p class="text-gray-500 text-sm mt-3">
+                        2077 B.S. – 2079 B.S.
+                    </p>
+
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Studying computer applications and economics as a major subject.
+                    </p>
+
+                </div>
+
+
+                <!-- Bachelor's Degree -->
+                <div class="relative bg-[#191923] border border-gray-800 rounded-2xl p-6 hover:border-purple-500 transition duration-300">
+
+                    <div class="absolute -left-[42px] top-7 w-5 h-5 bg-purple-500 rounded-full border-4 border-[#0f0f14]"></div>
+
+                    <span class="text-purple-400 text-sm font-semibold">
+                        Bachelor's Degree
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Bachelor of Computer Applications (BCA)
+                    </h3>
+
+                    <p class="text-gray-400 mt-2">
+                        Samriddhi College
+                    </p>
+
+                    <p class="text-gray-500 text-sm mt-3">
+                        2079 B.S. – Running
+                    </p>
+
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Studying computer applications, programming,
+                        database management, web development, and
+                        software engineering while developing practical
+                        technical skills.
+                    </p>
+
+                </div>
+
+
+                <!-- Python and Django -->
+                <div class="relative bg-[#191923] border border-gray-800 rounded-2xl p-6 hover:border-purple-500 transition duration-300">
+
+                    <div class="absolute -left-[42px] top-7 w-5 h-5 bg-purple-500 rounded-full border-4 border-[#0f0f14]"></div>
+
+                    <span class="text-purple-400 text-sm font-semibold">
+                        Professional Learning
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Python & Django Development
+                    </h3>
+
+                    <p class="text-gray-400 mt-2">
+                        Deshna Infotech
+                    </p>
+
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Learning Python fundamentals, CRUD operations and the Django framework.
+                    </p>
+
+                </div>
+
+
+                <!-- Cybersecurity -->
+                <div class="relative bg-[#191923] border border-gray-800 rounded-2xl p-6 hover:border-purple-500 transition duration-300">
+
+                    <div class="absolute -left-[42px] top-7 w-5 h-5 bg-purple-500 rounded-full border-4 border-[#0f0f14]"></div>
+
+                    <span class="text-purple-400 text-sm font-semibold">
+                        Professional Learning
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Cybersecurity
+                    </h3>
+
+                    <p class="text-gray-400 mt-2">
+                        Clouds Web Nepal
+                    </p>
+
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Recently joined to develop cybersecurity knowledge and practical skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 md:px-16 bg-[#15151d]">
+
+        <div class="max-w-4xl mx-auto">
+
+            <!-- Heading -->
+            <div class="text-center mb-12">
+
+                <p class="text-purple-400 mb-3">
+                    Get in touch
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    Contact <span class="text-purple-500">Me</span>
+                </h2>
+
+                <p class="text-gray-400 mt-4">
+                    Have a project or question? Feel free to send me a message.
+                </p>
+
+            </div>
+
+            <!-- Contact Form -->
+            <form method="POST"
+                action="{% url 'contact' %}"
+                class="bg-[#20202b] p-8 rounded-2xl border border-gray-800 space-y-5">
+
+                {% csrf_token %}
+
+                <div>
+
+                    <label class="block mb-2 text-gray-300">
+                        Your Name
+                    </label>
+
+                    <input type="text"
+                        name="name"
+                        required
+                        placeholder="Enter your name"
+                        class="w-full p-3 rounded-lg bg-[#15151d] border border-gray-700 focus:border-purple-500 outline-none">
+
+                </div>
+
+
+                <div>
+
+                    <label class="block mb-2 text-gray-300">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                        name="email"
+                        required
+                        placeholder="Enter your email"
+                        class="w-full p-3 rounded-lg bg-[#15151d] border border-gray-700 focus:border-purple-500 outline-none">
+
+                </div>
+
+
+                <div>
+
+                    <label class="block mb-2 text-gray-300">
+                        Subject
+                    </label>
+
+                    <input type="text"
+                        name="subject"
+                        required
+                        placeholder="Enter subject"
+                        class="w-full p-3 rounded-lg bg-[#15151d] border border-gray-700 focus:border-purple-500 outline-none">
+
+                </div>
+
+
+                <div>
+
+                    <label class="block mb-2 text-gray-300">
+                        Message
+                    </label>
+
+                    <textarea name="message"
+                        rows="5"
+                        required
+                        placeholder="Write your message..."
+                        class="w-full p-3 rounded-lg bg-[#15151d] border border-gray-700 focus:border-purple-500 outline-none"></textarea>
+
+                </div>
+
+
+                <button type="submit"
+                    class="w-full bg-purple-600 hover:bg-purple-700 py-3 rounded-lg font-semibold transition">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="bg-[#0b0b10] border-t border-gray-800 px-6 md:px-16 py-10">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+
+                <!-- Logo and Description -->
+                <div class="text-center md:text-left">
+
+                    <h2 class="text-2xl font-bold whitespace-nowrap">
+                        <span class="text-purple-500">S</span>anju
+                    </h2>
+
+                    <p class="text-gray-400 text-sm mt-3">
+                        Building skills, creating projects and growing every day.
+                    </p>
+
+                </div>
+
+
+                <!-- Footer Navigation -->
+                <div class="flex flex-wrap justify-center gap-5 text-gray-400 text-sm">
+
+                    <a href="#home" class="hover:text-purple-400 transition">Home</a>
+                    <a href="#about" class="hover:text-purple-400 transition">About</a>
+                    <a href="#skills" class="hover:text-purple-400 transition">Skills</a>
+                    <a href="#projects" class="hover:text-purple-400 transition">Projects</a>
+                    <a href="#education" class="hover:text-purple-400 transition">Education</a>
+                    <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+
+                </div>
+
+
+                <!-- Social Links -->
+                <div class="flex gap-5">
+
+                    <a href="https://github.com/Sanju-nagarkoti"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-purple-400 transition">
+                        GitHub
+                    </a>
+
+                    <a href="https://linkedin.com/in/sanju-nagarkoti"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-purple-400 transition">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center">
+
+                <p class="text-gray-500 text-sm">
+                    © 2026 Sanju Nagarkoti. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
