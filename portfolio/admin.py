@@ -10,13 +10,5 @@ class ContactAdmin(admin.ModelAdmin):
     list_filter = ('created_at',)
 
 
-@admin.register(Skill)
-class SkillAdmin(admin.ModelAdmin):
-    list_display = ('name', 'description', 'proficiency')
-    search_fields = ('name',)
-
-
-@admin.register(Project)
-class ProjectAdmin(admin.ModelAdmin):
-    list_display = ('title', 'technologies', 'created_at')
-    search_fields = ('title', 'technologies')
+admin.site.register(Skill)
+admin.site.register(Project)
